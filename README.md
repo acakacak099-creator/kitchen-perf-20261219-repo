@@ -1,0 +1,7 @@
+# Kitchen Perfumery — make.fun bounty entry
+
+[![make.fun · u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+[![rank](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/acakacak099-creator/kitchen-perf-20261219-repo/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+[![reward](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/acakacak099-creator/kitchen-perf-20261219-repo/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+
+A beginner DIY perfume recipe inspired by the publicly known notes of Black Opium (black coffee, vanilla, jasmine, orange blossom, pear, pink pepper, patchouli, cedar): a 30 g batch with grams per ingredient, simple mixing steps, two weeks' maceration plus a week's cure, and patch-test safety. `main.py` writes the 994-character recipe to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
